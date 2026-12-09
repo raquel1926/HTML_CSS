@@ -1,4 +1,6 @@
-/* TOM RIDDLE — estilos principais */
+/* =====================================
+   TOM RIDDLE — ESTILOS PRINCIPAIS
+===================================== */
 
 :root {
   --bg: #10110f;
@@ -11,15 +13,17 @@
 }
 
 * {
+  margin: 0;
+  padding: 0;
   box-sizing: border-box;
 }
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 25px;
 }
 
 body {
-  margin: 0;
   background: var(--bg);
   color: var(--cream);
   font-family: "DM Sans", sans-serif;
@@ -32,8 +36,7 @@ a {
   text-decoration: none;
 }
 
-a:focus-visible,
-.btn:focus-visible {
+a:focus-visible {
   outline: 2px solid var(--gold);
   outline-offset: 5px;
 }
@@ -43,7 +46,9 @@ a:focus-visible,
   margin: 0 auto;
 }
 
-/* NAVEGAÇÃO */
+/* =====================================
+   NAVEGAÇÃO
+===================================== */
 
 nav {
   min-height: 82px;
@@ -77,7 +82,9 @@ nav {
   color: var(--gold);
 }
 
-/* APRESENTAÇÃO */
+/* =====================================
+   APRESENTAÇÃO
+===================================== */
 
 .hero {
   min-height: 690px;
@@ -159,7 +166,9 @@ h1 span {
   color: #111;
 }
 
-/* RETRATO */
+/* =====================================
+   RETRATO
+===================================== */
 
 .portrait {
   height: 520px;
@@ -168,12 +177,14 @@ h1 span {
   align-items: center;
   justify-content: center;
   overflow: hidden;
+
   background: radial-gradient(
     ellipse at 50% 40%,
     #343126 0,
     #1c1c17 42%,
     #11120f 75%
   );
+
   border: 1px solid var(--line);
 }
 
@@ -208,13 +219,16 @@ h1 span {
   right: 28px;
   display: flex;
   justify-content: space-between;
+  gap: 12px;
   font-size: 9px;
   letter-spacing: .2em;
   text-transform: uppercase;
   color: #bcb29c;
 }
 
-/* SEÇÕES */
+/* =====================================
+   SEÇÕES
+===================================== */
 
 section {
   padding: 100px 0;
@@ -240,16 +254,20 @@ section {
   font-size: 13px;
 }
 
-/* FRASE */
+/* =====================================
+   FRASE
+===================================== */
 
 .quote {
   padding: 42px 48px;
   border-left: 2px solid var(--gold);
+
   background: linear-gradient(
     100deg,
     rgba(182, 154, 98, .09),
     transparent
   );
+
   font-family: "Cinzel", serif;
   font-size: clamp(20px, 3vw, 29px);
   line-height: 1.55;
@@ -266,7 +284,9 @@ section {
   color: var(--gold);
 }
 
-/* LINHA DO TEMPO */
+/* =====================================
+   LINHA DO TEMPO
+===================================== */
 
 .timeline {
   display: grid;
@@ -284,17 +304,18 @@ section {
 
 .timeline h3 {
   font-size: 18px;
-  margin: 0 0 7px;
+  margin-bottom: 7px;
 }
 
 .timeline p {
-  margin: 0;
   color: var(--muted);
   font-size: 13px;
   max-width: 650px;
 }
 
-/* CARTÕES */
+/* =====================================
+   CARTÕES
+===================================== */
 
 .cards {
   display: grid;
@@ -329,14 +350,16 @@ section {
 .card p {
   color: var(--muted);
   font-size: 13px;
-  margin: 0;
 }
 
-/* ENCERRAMENTO */
+/* =====================================
+   ENCERRAMENTO
+===================================== */
 
 .final {
   padding: 100px 0;
   text-align: center;
+
   background: radial-gradient(
     ellipse at center,
     rgba(113, 60, 58, .2),
@@ -360,7 +383,9 @@ section {
   font-size: 14px;
 }
 
-/* RODAPÉ */
+/* =====================================
+   RODAPÉ
+===================================== */
 
 footer {
   border-top: 1px solid var(--line);
@@ -374,9 +399,12 @@ footer {
   gap: 15px;
 }
 
-/* RESPONSIVIDADE */
+/* =====================================
+   RESPONSIVIDADE
+===================================== */
 
 @media (max-width: 760px) {
+
   .wrap {
     width: min(calc(100% - 36px), 560px);
   }
@@ -439,9 +467,12 @@ footer {
   }
 }
 
-/* TELAS MUITO PEQUENAS */
+/* =====================================
+   TELAS PEQUENAS
+===================================== */
 
 @media (max-width: 400px) {
+
   .brand {
     font-size: 11px;
   }
@@ -469,11 +500,15 @@ footer {
   .btn {
     text-align: center;
   }
+
 }
 
-/* REDUZIR ANIMAÇÕES */
+/* =====================================
+   ACESSIBILIDADE
+===================================== */
 
 @media (prefers-reduced-motion: reduce) {
+
   html {
     scroll-behavior: auto;
   }
@@ -485,4 +520,5 @@ footer {
     animation-duration: .01ms !important;
     animation-iteration-count: 1 !important;
   }
+
 }
